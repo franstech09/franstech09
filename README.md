@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Frans 👋
+
+I'm passionate about exploring the broad possibilities of web development by designing and building different kinds of websites, from well known to an idea that just popped into my head.
+
+## 🛠️ Technologies
+
+**Languages**
+![HTML](https://shields.io)
+![CSS](https://img.shields.io/badge)
+![JavaScript](https://www.w3schools.com/js/)
+
+**Frameworks & Libraries**
+![](https://shields.io/badge/-react-4377cb?logo=react)
+
+**Tools & Platforms**
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)
+![VS Code](https://img.shields.io/badge/just%20the%20message-8A2BE2)
+![Vite](https://shields.io)
+![Firebase](https://shields.io)
+
 
 <!--
-**jfcaabaydev/jfcaabaydev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
+Projects
+GitHub Stats
 -->
