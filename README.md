@@ -5,19 +5,19 @@ I'm passionate about exploring the broad possibilities of web development by des
 ## 🛠️ Technologies
 
 **Languages**
-![HTML](https://shields.io)
-![CSS](https://img.shields.io/badge)
-![JavaScript](https://www.w3schools.com/js/)
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
 
 **Frameworks & Libraries**
-![](https://shields.io/badge/-react-4377cb?logo=react)
+![React](https://shields.io/badge/-React-4377cb?logo=react)
 
 **Tools & Platforms**
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)
-![VS Code](https://img.shields.io/badge/just%20the%20message-8A2BE2)
-![Vite](https://shields.io)
-![Firebase](https://shields.io)
+![GitHub](https://img.shields.io/badge/GitHub-gray?logo=github)
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4)
+![Vite](https://img.shields.io/badge/Vite-white?logo=vite)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white%22/%3E)
 
 
 <!--
